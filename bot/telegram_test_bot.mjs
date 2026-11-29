@@ -1,3 +1,4 @@
+import http from "node:http";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
@@ -136,6 +137,18 @@ async function poll() {
       await new Promise((r) => setTimeout(r, 3000));
     }
   }
+}
+
+if (process.env.PORT) {
+  const port = Number(process.env.PORT);
+  http
+    .createServer((_req, res) => {
+      res.writeHead(200, { "Content-Type": "text/plain" });
+      res.end("Silent King bot is running");
+    })
+    .listen(port, "0.0.0.0", () => {
+      console.log(`Health server listening on port ${port}`);
+    });
 }
 
 poll().catch((err) => {
