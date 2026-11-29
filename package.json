@@ -1,0 +1,8 @@
+{
+  "name": "silent-king-bot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node bot/telegram_test_bot.mjs"
+  }
+}

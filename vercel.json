@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "api/webhook.js": {
+      "includeFiles": "{SYSTEM_PROMPT.md,.agents/skills/**}",
+      "maxDuration": 60
+    }
+  }
+}
