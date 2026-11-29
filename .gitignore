@@ -1,0 +1,8 @@
+# Secrets
+.env
+
+# Logs & runtime
+*.log
+node_modules/
+__pycache__/
+.venv/
